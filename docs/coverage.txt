@@ -1,0 +1,19 @@
+Покриття тестами (flutter test --coverage, ліній у lib/)
+31 тест, усі пройшли. flutter analyze: No issues found.
+
+Файл                            покрито/рядків
+lib/main.dart                        18 / 19
+lib/models/product.dart               4 / 6
+lib/models/user.dart                  7 / 9
+lib/screens/home_screen.dart         26 / 26
+lib/screens/products_screen.dart     37 / 41
+lib/screens/profile_screen.dart      32 / 32
+lib/screens/showcase_screen.dart     29 / 31
+lib/utils/app_state.dart             30 / 30
+lib/utils/themes.dart                 8 / 8
+lib/widgets/animated_counter.dart    65 / 66
+lib/widgets/custom_button.dart       34 / 34
+lib/widgets/product_card.dart       103 / 104
+lib/widgets/profile_widget.dart      32 / 32
+РАЗОМ                               425 / 438 = 97,0 %
+Не покриті: gridDelegate-гілки, copyWith і equals/hashCode моделей, один рядок showcase і product_card.
